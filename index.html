@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c0c0e" />
+  <meta
+    name="description"
+    content="Compartilhe qual será a sua atitude Brabo em 2027. Start Brabo 2027 — Nossa atitude faz a diferença!"
+  />
+  <title>Start Brabo 2027 — Nossa Atitude Faz a Diferença!</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 52'%3E%3Cpath d='M4 4H46C53.732 4 60 10.268 60 18C60 22.1 58.2 25.8 55.3 28.3C58.2 30.8 60 34.5 60 38.6C60 44.9 54.9 50 48.6 50H4V40.5H46.5C49.5 40.5 51.5 38.8 51.5 36.2C51.5 33.7 49.5 32 46.5 32H14V22.5H45.5C48.5 22.5 50.5 20.8 50.5 18.2C50.5 15.6 48.5 13.8 45.5 13.8H4V4Z' fill='%23EF3B24'/%3E%3C/svg%3E"
+  />
+  <link rel="preload" as="image" href="assets/header-rocket.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <main class="form-card" aria-label="Formulário Start Brabo 2027">
+      <span class="kv-corner kv-corner--tl" aria-hidden="true"></span>
+      <span class="kv-corner kv-corner--br" aria-hidden="true"></span>
+
+      <!-- ==================== TOPO ==================== -->
+      <header class="hero">
+        <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <img src="assets/logo-brabo-branca.png" alt="Brabo Concursos" class="kv-logo kv-anim" style="--i: 0" />
+          <div class="kv-title kv-anim" style="--i: 1" aria-label="Start Brabo 2027">
+            <span class="kv-start">START</span>
+            <span class="kv-brabo">BRABO</span>
+            <span class="kv-year">2027</span>
+            <svg class="kv-year-underline" viewBox="0 0 220 20" fill="none" aria-hidden="true">
+              <path class="draw-line" pathLength="1" d="M4 15C70 4 150 3 216 10" stroke="#EF3B24" stroke-width="5" stroke-linecap="round" />
+            </svg>
+          </div>
+
+          <div class="kv-motto kv-anim" style="--i: 2">
+            <p>Bora fazer<br />acontecer!</p>
+            <svg class="kv-motto-rocket" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M30 8c5-2 10-2 10-2s0 5-2 10L26 28l-6-6L30 8Z" stroke="#EF3B24" stroke-width="2.4" stroke-linejoin="round" />
+              <circle cx="32" cy="16" r="2.6" stroke="#EF3B24" stroke-width="2.2" />
+              <path d="M20 22l-7 1-4 5 7 1M26 28l-1 7-5 4-1-7" stroke="#EF3B24" stroke-width="2.2" stroke-linejoin="round" />
+              <path d="M14 34l-6 6M18 38l-4 4M10 30l-4 4" stroke="#EF3B24" stroke-width="2.4" stroke-linecap="round" />
+            </svg>
+            <svg class="kv-motto-underline" viewBox="0 0 240 16" fill="none" aria-hidden="true">
+              <path class="draw-line" pathLength="1" d="M4 12C80 3 160 2 236 7" stroke="#EF3B24" stroke-width="4" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <!-- ==================== BOAS-VINDAS ==================== -->
+      <section class="intro kv-anim" style="--i: 3">
+        <span class="kv-sparks" aria-hidden="true"><i></i><i></i><i></i></span>
+        <h1 class="intro-heading">Bem-vindo(a) de volta, <span class="text-red">Brabo!</span></h1>
+        <p class="intro-text">
+          Descansamos, recarregamos e agora é hora de <strong>voltar com tudo!</strong>
+          <strong>2027</strong> chegou com novas oportunidades, desafios e muitas possibilidades de fazer a diferença.
+        </p>
+        <div class="intro-cta">
+          <span>E para começar, queremos saber:</span>
+          <span class="intro-pill">Qual será a sua atitude Brabo em 2027?</span>
+        </div>
+      </section>
+
+      <!-- ==================== FORMULÁRIO ==================== -->
+      <form id="braboForm" class="form" novalidate>
+        <!-- Pergunta 1 -->
+        <div class="question-block kv-anim" style="--i: 4">
+          <div class="question-header">
+            <span class="step-badge" aria-hidden="true">1</span>
+            <label for="nomeInput" class="question-title">Como você gostaria de ser identificado no nosso mural?</label>
+          </div>
+          <input
+            type="text"
+            id="nomeInput"
+            name="nome"
+            class="field-input"
+            placeholder="Seu nome ou apelido"
+            maxlength="80"
+            autocomplete="name"
+            enterkeyhint="next"
+            required
+          />
+          <div class="input-feedback-row">
+            <span class="error-msg" id="nomeError" role="alert" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <!-- Pergunta 2 -->
+        <div class="question-block kv-anim" style="--i: 5">
+          <div class="question-header">
+            <span class="step-badge" aria-hidden="true">2</span>
+            <label for="atitudeInput" class="question-title">Complete a frase:</label>
+          </div>
+
+          <div class="live-phrase" aria-hidden="true">
+            <span class="live-phrase-label">Assim vai aparecer no mural</span>
+            <p>
+              <span class="live-fixed">Em 2027, quero contribuir para a Brabo sendo uma pessoa que</span>
+              <span class="live-typed is-empty" id="liveTyped">&hellip;</span><span class="live-caret"></span>
+            </p>
+          </div>
+
+          <textarea
+            id="atitudeInput"
+            name="atitude"
+            class="field-input field-area"
+            placeholder="&hellip;complete aqui com a sua atitude ✨"
+            maxlength="300"
+            required
+          ></textarea>
+
+          <div class="char-counter-row">
+            <span class="error-msg" id="atitudeError" role="alert" aria-live="polite"></span>
+            <span class="char-counter" id="charCounter" aria-live="polite">0/300</span>
+          </div>
+
+          <div class="chips">
+            <p class="chips-label">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 21h6M10 18h4M12 3a6 6 0 0 0-3 11.2V16h6v-1.8A6 6 0 0 0 12 3Z" /></svg>
+              Sem ideia? Toque numa inspiração:
+            </p>
+            <div class="chips-list">
+              <button type="button" class="chip" data-text="colabora com o time">Colabora com o time</button>
+              <button type="button" class="chip" data-text="compartilha conhecimento">Compartilha conhecimento</button>
+              <button type="button" class="chip" data-text="busca soluções">Busca soluções</button>
+              <button type="button" class="chip" data-text="aprende continuamente">Aprende continuamente</button>
+              <button type="button" class="chip" data-text="tem iniciativa">Tem iniciativa</button>
+              <button type="button" class="chip" data-text="faz acontecer">Faz acontecer</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Combustível + envio -->
+        <div class="launch-pad kv-anim" style="--i: 6">
+          <div class="fuel" id="fuel" aria-hidden="true">
+            <div class="fuel-head">
+              <span>Combustível do foguete</span>
+              <span class="fuel-percent" id="fuelPercent">0%</span>
+            </div>
+            <div class="fuel-track">
+              <div class="fuel-fill" id="fuelFill"><span class="fuel-rocket">🚀</span></div>
+            </div>
+          </div>
+
+          <div class="submit-row">
+            <button type="submit" class="submit-btn" id="submitBtn">
+              <span class="btn-spinner" aria-hidden="true"></span>
+              <span class="btn-label">Lançar meu compromisso <span class="rocket-emoji" role="img" aria-label="foguete">🚀</span></span>
+            </button>
+          </div>
+        </div>
+      </form>
+
+      <!-- ==================== RODAPÉ ==================== -->
+      <footer class="site-footer kv-anim" style="--i: 7">
+        <ul class="kv-values" aria-label="Valores Brabo">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4ZM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8M10 17h4" /></svg>
+            Resultado
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="3" /><circle cx="5.5" cy="10" r="2.2" /><circle cx="18.5" cy="10" r="2.2" /><path d="M6.5 19a5.5 5.5 0 0 1 11 0M2 18.5a3.8 3.8 0 0 1 4.6-3.6M22 18.5a3.8 3.8 0 0 0-4.6-3.6" /></svg>
+            Pertencimento
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 21h6M10 18h4M12 3a6 6 0 0 0-3 11.2V16h6v-1.8A6 6 0 0 0 12 3Z" /></svg>
+            Inovação
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20h16M6 16v2M10 12v6M14 9v9M18 5v13M5 11l5-4 4 2 6-6M16 3h4v4" /></svg>
+            Evolução
+          </li>
+        </ul>
+        <p class="footer-phrase">Juntos, fazemos um <strong>2027</strong> ainda maior!</p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- ==================== TELA FINAL (após o lançamento) ==================== -->
+  <section class="finale" id="finale" hidden aria-live="polite" aria-label="Compromisso enviado">
+    <div class="finale-card">
+      <span class="kv-corner kv-corner--tl" aria-hidden="true"></span>
+      <span class="kv-corner kv-corner--br" aria-hidden="true"></span>
+      <svg class="kv-watermark" viewBox="0 0 64 52" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 4H46C53.732 4 60 10.268 60 18C60 22.1 58.2 25.8 55.3 28.3C58.2 30.8 60 34.5 60 38.6C60 44.9 54.9 50 48.6 50H4V40.5H46.5C49.5 40.5 51.5 38.8 51.5 36.2C51.5 33.7 49.5 32 46.5 32H14V22.5H45.5C48.5 22.5 50.5 20.8 50.5 18.2C50.5 15.6 48.5 13.8 45.5 13.8H4V4Z" fill="currentColor" />
+      </svg>
+      <div class="confetti-field" id="confettiField" aria-hidden="true"></div>
+
+      <div class="finale-grid">
+        <div class="finale-left">
+          <img src="assets/logo-brabo-branca.png" alt="Brabo Concursos" class="kv-logo kv-anim" style="--i: 0" />
+
+          <div class="kv-title kv-anim" style="--i: 1" aria-label="Start Brabo 2027">
+            <span class="kv-start">START</span>
+            <span class="kv-brabo">BRABO</span>
+            <span class="kv-year">2027</span>
+            <svg class="kv-year-underline" viewBox="0 0 220 20" fill="none" aria-hidden="true">
+              <path class="draw-line" pathLength="1" d="M4 15C70 4 150 3 216 10" stroke="#EF3B24" stroke-width="5" stroke-linecap="round" />
+            </svg>
+          </div>
+
+          <div class="kv-motto kv-anim" style="--i: 2">
+            <p>Bora fazer<br />acontecer!</p>
+            <svg class="kv-motto-rocket" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M30 8c5-2 10-2 10-2s0 5-2 10L26 28l-6-6L30 8Z" stroke="#EF3B24" stroke-width="2.4" stroke-linejoin="round" />
+              <circle cx="32" cy="16" r="2.6" stroke="#EF3B24" stroke-width="2.2" />
+              <path d="M20 22l-7 1-4 5 7 1M26 28l-1 7-5 4-1-7" stroke="#EF3B24" stroke-width="2.2" stroke-linejoin="round" />
+              <path d="M14 34l-6 6M18 38l-4 4M10 30l-4 4" stroke="#EF3B24" stroke-width="2.4" stroke-linecap="round" />
+            </svg>
+            <svg class="kv-motto-underline" viewBox="0 0 240 16" fill="none" aria-hidden="true">
+              <path class="draw-line" pathLength="1" d="M4 12C80 3 160 2 236 7" stroke="#EF3B24" stroke-width="4" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+
+        <span class="finale-divider" aria-hidden="true"></span>
+
+        <div class="finale-right">
+          <span class="kv-sparks" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h2 class="finale-heading kv-anim" style="--i: 2">
+            Missão lançada,<br /><span class="finale-name" id="finaleNome"></span>!
+          </h2>
+          <p class="finale-text kv-anim" style="--i: 3">
+            Seu compromisso já está a caminho do <strong>nosso mural</strong> e agora faz parte da história de 2027.
+          </p>
+          <p class="finale-text kv-anim" style="--i: 4">
+            Que este ano seja repleto de <strong>conquistas</strong>, <strong>aprendizados</strong> e
+            <strong>vitórias</strong>. A gente confia em você e no seu trabalho, e sabe que a sua atitude
+            vai fazer toda a diferença!
+          </p>
+
+          <div class="finale-commit kv-anim" style="--i: 5">
+            <p class="finale-commit-label">Sua atitude Brabo em 2027:</p>
+            <p class="finale-commit-box" id="finaleQuote"></p>
+          </div>
+        </div>
+      </div>
+
+      <ul class="kv-values" aria-label="Valores Brabo">
+        <li class="kv-anim" style="--i: 6">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4ZM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8M10 17h4" /></svg>
+          Resultado
+        </li>
+        <li class="kv-anim" style="--i: 7">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="3" /><circle cx="5.5" cy="10" r="2.2" /><circle cx="18.5" cy="10" r="2.2" /><path d="M6.5 19a5.5 5.5 0 0 1 11 0M2 18.5a3.8 3.8 0 0 1 4.6-3.6M22 18.5a3.8 3.8 0 0 0-4.6-3.6" /></svg>
+          Pertencimento
+        </li>
+        <li class="kv-anim" style="--i: 8">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 21h6M10 18h4M12 3a6 6 0 0 0-3 11.2V16h6v-1.8A6 6 0 0 0 12 3Z" /></svg>
+          Inovação
+        </li>
+        <li class="kv-anim" style="--i: 9">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20h16M6 16v2M10 12v6M14 9v9M18 5v13M5 11l5-4 4 2 6-6M16 3h4v4" /></svg>
+          Evolução
+        </li>
+      </ul>
+
+      <div class="finale-actions kv-anim" style="--i: 10">
+        <button type="button" class="finale-reset" id="resetBtn">Enviar outra resposta</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overlay de lançamento (animação exibida entre o envio e o agradecimento) -->
+  <div class="launch-overlay" id="launchOverlay" hidden aria-hidden="true">
+    <div class="launch-stars" aria-hidden="true"></div>
+    <div class="smoke-field" id="smokeField" aria-hidden="true"></div>
+    <div class="launch-stage">
+      <svg class="rocket" id="rocketSvg" viewBox="0 0 90 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="flameGradient" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FFD166" />
+            <stop offset="55%" stop-color="#EF3B24" />
+            <stop offset="100%" stop-color="#D32E19" />
+          </linearGradient>
+        </defs>
+        <ellipse class="rocket-shadow" cx="45" cy="156" rx="22" ry="4" />
+        <g class="rocket-flame" id="rocketFlame">
+          <path d="M45 96 C 31 116, 33 138, 45 154 C 57 138, 59 116, 45 96 Z" fill="url(#flameGradient)" />
+          <path d="M45 100 C 38 114, 39 128, 45 140 C 51 128, 52 114, 45 100 Z" fill="#FFE8A3" opacity="0.9" />
+        </g>
+        <g class="rocket-body">
+          <path d="M45 6 C 60 22, 64 50, 61 84 L 29 84 C 26 50, 30 22, 45 6 Z" fill="#FFFFFF" />
+          <path d="M45 6 C 55 18, 60 34, 61 50 L 29 50 C 30 34, 35 18, 45 6 Z" fill="#F2F2F5" />
+          <path d="M18 70 L29 56 L29 88 Z" fill="#EF3B24" />
+          <path d="M72 70 L61 56 L61 88 Z" fill="#EF3B24" />
+          <path d="M26 84 L29 100 L45 108 L61 100 L64 84 Z" fill="#EF3B24" />
+          <circle cx="45" cy="42" r="11" fill="#0C0C0E" />
+          <circle cx="45" cy="42" r="7.5" fill="#8FD3FF" />
+        </g>
+      </svg>
+    </div>
+    <p class="launch-caption" id="launchCaption">Decolando com sua atitude Brabo&hellip; 🚀</p>
+    <div class="smoke-wall" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <script src="/env.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
