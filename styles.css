@@ -1363,17 +1363,54 @@ body {
     grid-template-columns: 1fr;
   }
 
+  .finale-grid {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .finale-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .finale .kv-title {
+    align-items: center;
+  }
+
+  .finale .kv-year {
+    margin-left: 0;
+    transform-origin: center;
+  }
+
+  .finale .kv-year-underline,
+  .finale .kv-motto-underline {
+    margin-inline: auto;
+  }
+
+  .finale .kv-motto-rocket {
+    right: -40px;
+    width: 38px;
+    height: 38px;
+  }
+
   .finale-divider {
     width: 64px;
     height: 3px;
     align-self: auto;
-    transform-origin: left;
+    transform-origin: center;
     animation-name: growRight;
   }
 
-  .kv-sparks {
-    top: -58px;
-    right: 0;
+  .finale .kv-sparks {
+    top: -52px;
+    right: auto;
+    left: 50%;
+    margin-left: -22px;
+  }
+
+  .finale-commit-box {
+    text-align: center;
   }
 
   .kv-values {
